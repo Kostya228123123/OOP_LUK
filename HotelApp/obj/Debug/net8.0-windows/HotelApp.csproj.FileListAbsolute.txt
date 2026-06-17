@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\sssssfs\HotelApp\bin\Debug\net8.0-windows\HotelApp.exe
+C:\Users\User\Desktop\sssssfs\HotelApp\bin\Debug\net8.0-windows\HotelApp.deps.json
+C:\Users\User\Desktop\sssssfs\HotelApp\bin\Debug\net8.0-windows\HotelApp.runtimeconfig.json
+C:\Users\User\Desktop\sssssfs\HotelApp\bin\Debug\net8.0-windows\HotelApp.dll
+C:\Users\User\Desktop\sssssfs\HotelApp\bin\Debug\net8.0-windows\HotelApp.pdb
+C:\Users\User\Desktop\sssssfs\HotelApp\obj\Debug\net8.0-windows\HotelApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\sssssfs\HotelApp\obj\Debug\net8.0-windows\HotelApp.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\sssssfs\HotelApp\obj\Debug\net8.0-windows\HotelApp.AssemblyInfo.cs
+C:\Users\User\Desktop\sssssfs\HotelApp\obj\Debug\net8.0-windows\HotelApp.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\sssssfs\HotelApp\obj\Debug\net8.0-windows\HotelApp.dll
+C:\Users\User\Desktop\sssssfs\HotelApp\obj\Debug\net8.0-windows\refint\HotelApp.dll
+C:\Users\User\Desktop\sssssfs\HotelApp\obj\Debug\net8.0-windows\HotelApp.pdb
+C:\Users\User\Desktop\sssssfs\HotelApp\obj\Debug\net8.0-windows\HotelApp.genruntimeconfig.cache
+C:\Users\User\Desktop\sssssfs\HotelApp\obj\Debug\net8.0-windows\ref\HotelApp.dll
